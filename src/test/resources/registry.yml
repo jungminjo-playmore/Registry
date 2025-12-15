@@ -1,2 +1,189 @@
 abc: alphabetic characters
 test: test
+
+stringValue: Hello World
+intValue: 42
+longValue: 9223372036854775807
+doubleValue: 3.141592653589793
+floatValue: 2.718
+booleanTrue: true
+booleanFalse: false
+
+negativeInt: -100
+negativeDouble: -99.99
+zero: 0
+emptyString: ""
+stringWithSpaces: "  spaced  "
+
+nullValue: null
+scientificNotation: 1.23e10
+hexValue: 0xFF
+infinity: .inf
+nan: .nan
+
+dateValue: 2024-12-25
+urlValue: "https://example.com/path?query=1"
+
+multiline: |
+  line1
+  line2
+  line3
+
+simpleUser:
+  name: John
+  age: 30
+
+userWithAddress:
+  name: Alice
+  age: 25
+  address:
+    city: Seoul
+    zipCode: "12345"
+    street: Gangnam-ro
+
+userWithTags:
+  name: Bob
+  age: 28
+  tags:
+    - developer
+    - gamer
+    - reader
+
+userWithMultipleAddresses:
+  name: Charlie
+  age: 35
+  addresses:
+    - city: Seoul
+      zipCode: "11111"
+      street: Street1
+    - city: Busan
+      zipCode: "22222"
+      street: Street2
+
+userList:
+  - name: User1
+    age: 20
+  - name: User2
+    age: 30
+  - name: User3
+    age: 40
+
+stringList:
+  - item1
+  - item2
+  - item3
+
+intList:
+  - 1
+  - 2
+  - 3
+
+userMap:
+  admin:
+    name: Admin
+    age: 99
+  guest:
+    name: Guest
+    age: 1
+
+stringMap:
+  key1: value1
+  key2: value2
+  key3: value3
+
+recursiveMap:
+  level1:
+    level2:
+      level3:
+        finalValue: deep-success
+
+complexDepartments:
+  company1:
+    engineering:
+      - name: Dev1
+        age: 25
+      - name: Dev2
+        age: 30
+    sales:
+      - name: Sales1
+        age: 28
+  company2:
+    hr:
+      - name: HR1
+        age: 35
+
+matrix:
+  - - a
+    - b
+    - c
+  - - d
+    - e
+    - f
+  - - g
+    - h
+    - i
+
+userArray:
+  - name: ArrayUser1
+    age: 21
+  - name: ArrayUser2
+    age: 22
+
+stringArray:
+  - arr1
+  - arr2
+  - arr3
+
+intArray:
+  - 10
+  - 20
+  - 30
+
+company:
+  name: TechCorp
+  employees:
+    - name: Employee1
+      age: 25
+      address:
+        city: Seoul
+        zipCode: "10000"
+    - name: Employee2
+      age: 30
+      tags:
+        - senior
+        - architect
+  userMap:
+    ceo:
+      name: CEO
+      age: 50
+    cto:
+      name: CTO
+      age: 45
+  departments:
+    dev:
+      - name: DevLead
+        age: 35
+      - name: DevMember
+        age: 28
+    qa:
+      - name: QALead
+        age: 32
+  nestedDepartments:
+    region1:
+      engineering:
+        - name: R1Eng1
+          age: 26
+        - name: R1Eng2
+          age: 27
+      sales:
+        - name: R1Sales1
+          age: 29
+    region2:
+      engineering:
+        - name: R2Eng1
+          age: 31
+  employeeArray:
+    - name: ArrEmp1
+      age: 23
+    - name: ArrEmp2
+      age: 24

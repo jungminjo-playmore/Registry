@@ -69,7 +69,8 @@ public class RunnerTest {
 
         assertTrue(content.contains("initStatic"), "Should contain initStatic method");
         assertTrue(content.contains("initInstance"), "Should contain initInstance method");
-        assertTrue(content.contains("loadYaml"), "Should contain loadYaml method");
+        assertTrue(content.contains("YamlLoader.load"), "Should use YamlLoader.load for YAML loading");
+        assertTrue(content.contains("RegistryConverter.convert"), "Should use RegistryConverter.convert for type conversion");
         assertTrue(content.contains("RunnerTest.class.getDeclaredField(\"test\")"), "Should contain static field injection for test");
         assertTrue(content.contains("RunnerTest.class"), "Should handle RunnerTest class for instance fields");
     }
