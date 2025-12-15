@@ -1,6 +1,6 @@
 plugins {
     id 'java-library'
-    id 'com.github.johnrengelman.shadow' version '7.1.2'
+    id 'com.gradleup.shadow' version '8.3.5'
     id 'maven-publish'
 }
 
@@ -14,23 +14,22 @@ repositories {
 publishing {
     publications {
         mavenLocal(MavenPublication) {
-            groupId = 'com.kenter7317'// groupId
+            groupId = 'com.kenter7317'
             artifactId = "Registry"
             version = '1.0.0-SNAPSHOT'
-            artifact '/jars/Registry-1.0.jar'
+            artifact layout.buildDirectory.file("jars/Registry-1.0.jar")
         }
     }
 }
 
 dependencies {
-    // https://mvnrepository.com/artifact/org.yaml/snakeyaml
     implementation 'org.yaml:snakeyaml:2.2'
-    testImplementation platform('org.junit:junit-bom:5.9.1')
+    testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
-    // https://mvnrepository.com/artifact/com.google.auto.service/auto-service
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     implementation 'com.google.auto.service:auto-service:1.1.1'
     annotationProcessor 'com.google.auto.service:auto-service:1.1.1'
-
+    testAnnotationProcessor project(':')
 }
 
 jar {
@@ -38,7 +37,7 @@ jar {
 }
 
 shadowJar {
-    destinationDirectory = file("/jars")
+    destinationDirectory = layout.buildDirectory.dir("jars")
     archiveBaseName.set('Registry')
     archiveClassifier.set('')
     archiveVersion.set('1.0')
@@ -49,5 +48,4 @@ test {
 
 clean {
     delete fileTree('jars/')
-    delete file('/jars')
 }
